@@ -1269,5 +1269,275 @@
    "Yazio: Espresso nicht eintragen; Likör bei Verwendung separat tracken (2 EL ≈ 30 g ≈ 90 kcal gesamt).",
    "Wein: süß, gereift, mit Nuss-, Karamell- und Orangenschalen-Aromen – greift Espresso und Orangenabrieb auf. Stil: 10 Jahre alter Tawny Port; Alternativen: Marsala Superiore, Vin Santo. Tipps: Taylor's 10 Years Old Tawny (ca. 21–33 €), Graham's 10 Years Old Tawny (ca. 30–37 €, Preis in DE nicht geprüft). Leicht gekühlt bei 12–14 °C servieren; geöffnet hält die Flasche mehrere Wochen und passt auch zum Kürbiskernparfait am ersten Tag."
   ]
+ },
+ {
+  "id": "kw49-gyros-teller",
+  "arbeitszeit": 20,
+  "batch": "2026-KW49",
+  "eier": "keine",
+  "gesamtzeit": 25,
+  "hinweise": [
+   "Gyrosgewürz nicht in Yazio eintragen (≈ 0 kcal). Bei Fertig-Gyrosgewürz mit Salz das Fleisch nicht zusätzlich salzen.",
+   "Krautsalat schmeckt am nächsten Tag noch besser – Rest als Beilage zum Linseneintopf oder Lunch."
+  ],
+  "naehrwerte_portion": {
+   "bst": 12,
+   "eiweiss": 61,
+   "fett": 12,
+   "kcal": 644,
+   "kh": 71
+  },
+  "portionen": 1,
+  "reihenfolge": 1,
+  "schritte": [
+   "Reis mit der doppelten Menge Salzwasser aufsetzen und 12–15 min garen.",
+   "Krautsalat: Weißkohl fein hobeln, Karotte raspeln, mit ½ TL Salz kräftig durchkneten. Mit 1 EL Weißweinessig, Olivenöl, Pfeffer, etwas Kümmel und 1–2 Tropfen Süßstoff anmachen und ziehen lassen.",
+   "Hähnchen in dünne Streifen schneiden, mit 1 TL Gyrosgewürz mischen. Paprika in Streifen, Zwiebel in Ringe schneiden.",
+   "Hähnchen in Rapsöl bei starker Hitze 4–5 min scharf anbraten, Paprika und Zwiebel zugeben und 4 min mitbraten.",
+   "Tzatziki: Gurke raspeln, gut ausdrücken, mit Skyr, gepresstem Knoblauch, Salz, Pfeffer und etwas Dill oder Minze verrühren.",
+   "Gyros mit Reis, Krautsalat und Tzatziki anrichten."
+  ],
+  "tags": [
+   "Geflügel",
+   "Pfanne",
+   "schnell"
+  ],
+  "titel": "Hähnchen-Gyros-Teller mit Krautsalat, Skyr-Tzatziki & Reis",
+  "zutaten": [
+   {
+    "einheit": "g",
+    "menge": 150,
+    "name": "Hähnchenbrustfilet, roh"
+   },
+   {
+    "einheit": "g",
+    "menge": 5,
+    "name": "Rapsöl"
+   },
+   {
+    "einheit": "g",
+    "menge": 150,
+    "name": "Paprika rot"
+   },
+   {
+    "einheit": "g",
+    "menge": 60,
+    "name": "Rote Zwiebel"
+   },
+   {
+    "einheit": "g",
+    "menge": 3,
+    "name": "Knoblauch"
+   },
+   {
+    "einheit": "g",
+    "menge": 50,
+    "name": "Basmatireis, trocken"
+   },
+   {
+    "einheit": "g",
+    "menge": 150,
+    "name": "Weißkohl"
+   },
+   {
+    "einheit": "g",
+    "menge": 50,
+    "name": "Karotte"
+   },
+   {
+    "einheit": "g",
+    "menge": 3,
+    "name": "Olivenöl"
+   },
+   {
+    "einheit": "g",
+    "menge": 150,
+    "name": "Skyr natur"
+   },
+   {
+    "einheit": "g",
+    "menge": 80,
+    "name": "Salatgurke"
+   }
+  ]
+ },
+ {
+  "id": "kw49-kabeljau-blech",
+  "arbeitszeit": 15,
+  "batch": "2026-KW49",
+  "eier": "keine",
+  "gesamtzeit": 45,
+  "hinweise": [
+   "TK-Kabeljau am Vorabend im Kühlschrank auftauen lassen und gut trocken tupfen, sonst wird das Gemüse wässrig.",
+   "Statt Kabeljau geht Seelachs (gleiche Menge, ähnliche Nährwerte) – günstiger."
+  ],
+  "naehrwerte_portion": {
+   "bst": 9,
+   "eiweiss": 50,
+   "fett": 17,
+   "kcal": 549,
+   "kh": 46
+  },
+  "portionen": 2,
+  "reihenfolge": 2,
+  "schritte": [
+   "Ofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vorheizen. Kartoffeln mit Schale in schmale Spalten schneiden, mit 10 g Olivenöl, Salz, Pfeffer und 1 TL Rosmarin oder Oregano auf einem Blech mischen, 20 min rösten.",
+   "Zucchini in halbe Scheiben, Zwiebel in Spalten schneiden, Knoblauch in Scheiben. Mit Kirschtomaten, Oliven und 5 g Olivenöl mischen, salzen.",
+   "Gemüse zu den Kartoffeln aufs Blech geben. Kabeljau trocken tupfen, salzen, pfeffern, mit etwas Zitronenschale und Paprikapulver würzen, obenauf legen. Weitere 12–15 min garen, bis der Fisch sich leicht zerpflücken lässt.",
+   "Feta mit einer Gabel zerdrücken, mit Skyr, Zitronensaft, etwas Zitronenabrieb, Pfeffer und Petersilie oder Dill glattrühren.",
+   "Alles mit dem Feta-Zitronen-Skyr servieren."
+  ],
+  "tags": [
+   "Fisch",
+   "Ofen"
+  ],
+  "titel": "Mediterraner Kabeljau vom Blech mit Kartoffeln, Zucchini & Feta-Zitronen-Skyr",
+  "zutaten": [
+   {
+    "einheit": "g",
+    "menge": 300,
+    "name": "Kabeljaufilet, roh (TK aufgetaut)"
+   },
+   {
+    "einheit": "g",
+    "menge": 400,
+    "name": "Kartoffeln, festkochend, roh"
+   },
+   {
+    "einheit": "g",
+    "menge": 300,
+    "name": "Zucchini"
+   },
+   {
+    "einheit": "g",
+    "menge": 250,
+    "name": "Kirschtomaten"
+   },
+   {
+    "einheit": "g",
+    "menge": 80,
+    "name": "Rote Zwiebel"
+   },
+   {
+    "einheit": "g",
+    "menge": 6,
+    "name": "Knoblauch"
+   },
+   {
+    "einheit": "g",
+    "menge": 15,
+    "name": "Olivenöl"
+   },
+   {
+    "einheit": "g",
+    "menge": 30,
+    "name": "Oliven schwarz, abgetropft"
+   },
+   {
+    "einheit": "g",
+    "menge": 200,
+    "name": "Skyr natur"
+   },
+   {
+    "einheit": "g",
+    "menge": 50,
+    "name": "Feta (Schafskäse)"
+   },
+   {
+    "einheit": "g",
+    "menge": 15,
+    "name": "Zitronensaft"
+   }
+  ]
+ },
+ {
+  "id": "kw49-linseneintopf",
+  "arbeitszeit": 20,
+  "batch": "2026-KW49",
+  "eier": "keine",
+  "gesamtzeit": 55,
+  "hinweise": [
+   "Gut einzufrieren; hält 3–4 Tage im Kühlschrank und wird aufgewärmt sämiger.",
+   "Würstchen-Nährwerte schwanken je nach Marke stark (ca. 140–230 kcal/100 g) – in Yazio am besten per Barcode das gekaufte Produkt nehmen. Vegetarisch: Veggie-Wiener in gleicher Menge."
+  ],
+  "naehrwerte_portion": {
+   "bst": 20,
+   "eiweiss": 30,
+   "fett": 14,
+   "kcal": 524,
+   "kh": 62
+  },
+  "portionen": 4,
+  "reihenfolge": 3,
+  "schritte": [
+   "Zwiebel, Karotten, Sellerie und Kartoffeln in 1 cm große Würfel schneiden, Lauch in Ringe. Linsen in einem Sieb abspülen.",
+   "Zwiebel, Karotten und Sellerie in Rapsöl 4 min anbraten, Tomatenmark 1 min mitrösten.",
+   "Linsen, Kartoffeln, Lauch, Brühe, 2 Lorbeerblätter und 1 TL Majoran zugeben. Aufkochen und halb zugedeckt 30–35 min köcheln, bis die Linsen weich sind; gelegentlich umrühren, bei Bedarf Wasser nachgießen.",
+   "Würstchen in Scheiben schneiden und die letzten 5 min im Eintopf erhitzen.",
+   "Lorbeer entfernen. Mit 2–3 EL Apfel- oder Rotweinessig, Salz, Pfeffer und 2–3 Tropfen Süßstoff (statt Zucker) süß-sauer abschmecken, Petersilie unterrühren."
+  ],
+  "tags": [
+   "Eintopf",
+   "Meal Prep",
+   "Hausmannskost"
+  ],
+  "titel": "Linseneintopf mit Geflügelwürstchen",
+  "zutaten": [
+   {
+    "einheit": "g",
+    "menge": 300,
+    "name": "Tellerlinsen (braune Linsen), trocken"
+   },
+   {
+    "einheit": "g",
+    "menge": 400,
+    "name": "Kartoffeln, mehligkochend, roh"
+   },
+   {
+    "einheit": "g",
+    "menge": 250,
+    "name": "Karotte"
+   },
+   {
+    "einheit": "g",
+    "menge": 200,
+    "name": "Lauch (Porree)"
+   },
+   {
+    "einheit": "g",
+    "menge": 150,
+    "name": "Knollensellerie"
+   },
+   {
+    "einheit": "g",
+    "menge": 100,
+    "name": "Zwiebel"
+   },
+   {
+    "einheit": "g",
+    "menge": 10,
+    "name": "Rapsöl"
+   },
+   {
+    "einheit": "g",
+    "menge": 30,
+    "name": "Tomatenmark"
+   },
+   {
+    "einheit": "ml",
+    "menge": 1500,
+    "name": "Gemüsebrühe (zubereitet)"
+   },
+   {
+    "einheit": "g",
+    "menge": 200,
+    "name": "Geflügel-Wiener Würstchen"
+   },
+   {
+    "einheit": "g",
+    "menge": 10,
+    "name": "Petersilie TK"
+   }
+  ]
  }
 ]

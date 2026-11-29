@@ -140,5 +140,66 @@
    "Muskat",
    "Grobes Meersalz"
   ]
+ },
+ {
+  "id": "2026-KW49",
+  "batch": "2026-KW49",
+  "pruefen": [
+   "Rapsöl",
+   "Olivenöl",
+   "Gemüsebrühe",
+   "Gyrosgewürz",
+   "Weißweinessig",
+   "Apfelessig",
+   "Süßstoff flüssig",
+   "Kümmel",
+   "Lorbeerblätter",
+   "Majoran",
+   "Rosmarin",
+   "Paprikapulver",
+   "Dill TK"
+  ],
+  "rubriken": [
+   {
+    "artikel": [
+     "Kartoffeln festkochend – 400 g",
+     "Kartoffeln mehligkochend – 400 g",
+     "Paprika rot – 1 Stück (150 g)",
+     "Zucchini – 2 Stück (300 g)",
+     "Kirschtomaten – 250 g",
+     "Weißkohl – 1 kleines Stück (150 g)",
+     "Karotten – 3 Stück (300 g)",
+     "Lauch – 1 Stange (200 g)",
+     "Knollensellerie – 1 kleines Stück (150 g)",
+     "Salatgurke – 1 Stück",
+     "Rote Zwiebeln – 2 Stück (140 g)",
+     "Zwiebel – 1 Stück (100 g)",
+     "Knoblauch – 1 Knolle",
+     "Zitrone – 1 Stück"
+    ],
+    "name": "Gemüse & Obst"
+   },
+   {
+    "artikel": [
+     "Hähnchenbrustfilet – 150 g",
+     "Kabeljaufilet TK – 300 g",
+     "Geflügel-Wiener – 200 g",
+     "Skyr natur – 350 g",
+     "Feta – 50 g",
+     "Petersilie TK – 1 Packung"
+    ],
+    "name": "Kühlregal & Tiefkühl"
+   },
+   {
+    "artikel": [
+     "Tellerlinsen – 300 g",
+     "Basmatireis – 50 g",
+     "Oliven schwarz – 1 Glas",
+     "Tomatenmark – 1 Tube"
+    ],
+    "name": "Vorrat & Konserven"
+   }
+  ],
+  "titel": "KW 49/2026 – 3 Rezepte (1 + 2 + 4 Portionen)"
  }
 ]
