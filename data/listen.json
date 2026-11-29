@@ -148,56 +148,61 @@
    "Rapsöl",
    "Olivenöl",
    "Gemüsebrühe",
-   "Gyrosgewürz",
-   "Weißweinessig",
-   "Apfelessig",
+   "Speisestärke",
    "Süßstoff flüssig",
-   "Kümmel",
-   "Lorbeerblätter",
-   "Majoran",
+   "Kreuzkümmel",
+   "Paprikapulver geräuchert",
+   "Paprikapulver edelsüß",
+   "Chiliflocken",
+   "Oregano",
+   "Basilikum getrocknet",
    "Rosmarin",
-   "Paprikapulver",
-   "Dill TK"
+   "Muskat",
+   "Alufolie",
+   "Dill oder Petersilie TK"
   ],
   "rubriken": [
    {
+    "name": "Gemüse & Obst",
     "artikel": [
+     "Süßkartoffel – 1 Stück (ca. 250 g)",
      "Kartoffeln festkochend – 400 g",
-     "Kartoffeln mehligkochend – 400 g",
-     "Paprika rot – 1 Stück (150 g)",
-     "Zucchini – 2 Stück (300 g)",
+     "Zucchini – 4 Stück (600 g)",
+     "Champignons – 250 g",
+     "Karotten – 2 Stück (200 g)",
+     "Paprika rot – 1 Stück (120 g)",
      "Kirschtomaten – 250 g",
-     "Weißkohl – 1 kleines Stück (150 g)",
-     "Karotten – 3 Stück (300 g)",
-     "Lauch – 1 Stange (200 g)",
-     "Knollensellerie – 1 kleines Stück (150 g)",
-     "Salatgurke – 1 Stück",
-     "Rote Zwiebeln – 2 Stück (140 g)",
+     "Frühlingszwiebeln – 1 Bund",
      "Zwiebel – 1 Stück (100 g)",
+     "Rote Zwiebel – 1 Stück (80 g)",
      "Knoblauch – 1 Knolle",
-     "Zitrone – 1 Stück"
-    ],
-    "name": "Gemüse & Obst"
+     "Zitrone – 1 Stück",
+     "Limette – 1 Stück"
+    ]
    },
    {
+    "name": "Kühlregal & Tiefkühl",
     "artikel": [
-     "Hähnchenbrustfilet – 150 g",
      "Kabeljaufilet TK – 300 g",
-     "Geflügel-Wiener – 200 g",
-     "Skyr natur – 350 g",
-     "Feta – 50 g",
-     "Petersilie TK – 1 Packung"
-    ],
-    "name": "Kühlregal & Tiefkühl"
+     "Skyr natur – 600 g",
+     "Milch 1,5 % – 500 ml",
+     "Feta – 75 g",
+     "Mozzarella light – 1 Kugel (125 g)",
+     "Parmesan – 30 g",
+     "Blattspinat TK – 200 g"
+    ]
    },
    {
+    "name": "Vorrat & Konserven",
     "artikel": [
-     "Tellerlinsen – 300 g",
-     "Basmatireis – 50 g",
-     "Oliven schwarz – 1 Glas",
-     "Tomatenmark – 1 Tube"
-    ],
-    "name": "Vorrat & Konserven"
+     "Sojagranulat – 100 g",
+     "Vollkorn-Lasagneplatten – 200 g",
+     "Passierte Tomaten – 700 g",
+     "Tomatenmark – 1 Tube",
+     "Kidneybohnen – 1 Dose",
+     "Mais – 1 kleine Dose",
+     "Oliven schwarz – 1 Glas"
+    ]
    }
   ],
   "titel": "KW 49/2026 – 3 Rezepte (1 + 2 + 4 Portionen)"

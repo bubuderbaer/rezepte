@@ -1271,94 +1271,83 @@
   ]
  },
  {
-  "id": "kw49-gyros-teller",
-  "arbeitszeit": 20,
+  "id": "kw49-gefuellte-suesskartoffel",
   "batch": "2026-KW49",
+  "reihenfolge": 1,
+  "titel": "Gefüllte Ofen-Süßkartoffel mit Bohnen, Mais, Feta & Limetten-Skyr",
+  "portionen": 1,
+  "arbeitszeit": 15,
+  "gesamtzeit": 50,
   "eier": "keine",
-  "gesamtzeit": 25,
-  "hinweise": [
-   "Gyrosgewürz nicht in Yazio eintragen (≈ 0 kcal). Bei Fertig-Gyrosgewürz mit Salz das Fleisch nicht zusätzlich salzen.",
-   "Krautsalat schmeckt am nächsten Tag noch besser – Rest als Beilage zum Linseneintopf oder Lunch."
+  "tags": [
+   "vegetarisch",
+   "Ofen"
   ],
   "naehrwerte_portion": {
-   "bst": 12,
-   "eiweiss": 61,
-   "fett": 12,
-   "kcal": 644,
-   "kh": 71
+   "kcal": 624,
+   "eiweiss": 36,
+   "kh": 80,
+   "fett": 13,
+   "bst": 20
   },
-  "portionen": 1,
-  "reihenfolge": 1,
-  "schritte": [
-   "Reis mit der doppelten Menge Salzwasser aufsetzen und 12–15 min garen.",
-   "Krautsalat: Weißkohl fein hobeln, Karotte raspeln, mit ½ TL Salz kräftig durchkneten. Mit 1 EL Weißweinessig, Olivenöl, Pfeffer, etwas Kümmel und 1–2 Tropfen Süßstoff anmachen und ziehen lassen.",
-   "Hähnchen in dünne Streifen schneiden, mit 1 TL Gyrosgewürz mischen. Paprika in Streifen, Zwiebel in Ringe schneiden.",
-   "Hähnchen in Rapsöl bei starker Hitze 4–5 min scharf anbraten, Paprika und Zwiebel zugeben und 4 min mitbraten.",
-   "Tzatziki: Gurke raspeln, gut ausdrücken, mit Skyr, gepresstem Knoblauch, Salz, Pfeffer und etwas Dill oder Minze verrühren.",
-   "Gyros mit Reis, Krautsalat und Tzatziki anrichten."
-  ],
-  "tags": [
-   "Geflügel",
-   "Pfanne",
-   "schnell"
-  ],
-  "titel": "Hähnchen-Gyros-Teller mit Krautsalat, Skyr-Tzatziki & Reis",
   "zutaten": [
    {
-    "einheit": "g",
-    "menge": 150,
-    "name": "Hähnchenbrustfilet, roh"
+    "name": "Süßkartoffel, roh",
+    "menge": 250,
+    "einheit": "g"
    },
    {
-    "einheit": "g",
+    "name": "Kidneybohnen, abgetropft",
+    "menge": 120,
+    "einheit": "g"
+   },
+   {
+    "name": "Mais, abgetropft",
+    "menge": 50,
+    "einheit": "g"
+   },
+   {
+    "name": "Paprika rot",
+    "menge": 120,
+    "einheit": "g"
+   },
+   {
+    "name": "Frühlingszwiebel",
+    "menge": 30,
+    "einheit": "g"
+   },
+   {
+    "name": "Rapsöl",
     "menge": 5,
-    "name": "Rapsöl"
+    "einheit": "g"
    },
    {
-    "einheit": "g",
+    "name": "Skyr natur",
     "menge": 150,
-    "name": "Paprika rot"
+    "einheit": "g"
    },
    {
-    "einheit": "g",
-    "menge": 60,
-    "name": "Rote Zwiebel"
+    "name": "Feta (Schafskäse)",
+    "menge": 25,
+    "einheit": "g"
    },
    {
-    "einheit": "g",
-    "menge": 3,
-    "name": "Knoblauch"
-   },
-   {
-    "einheit": "g",
-    "menge": 50,
-    "name": "Basmatireis, trocken"
-   },
-   {
-    "einheit": "g",
-    "menge": 150,
-    "name": "Weißkohl"
-   },
-   {
-    "einheit": "g",
-    "menge": 50,
-    "name": "Karotte"
-   },
-   {
-    "einheit": "g",
-    "menge": 3,
-    "name": "Olivenöl"
-   },
-   {
-    "einheit": "g",
-    "menge": 150,
-    "name": "Skyr natur"
-   },
-   {
-    "einheit": "g",
-    "menge": 80,
-    "name": "Salatgurke"
+    "name": "Limettensaft",
+    "menge": 10,
+    "einheit": "g"
    }
+  ],
+  "schritte": [
+   "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Süßkartoffel waschen, mehrfach mit einer Gabel einstechen und auf einem Blech mit Backpapier 40–45 min backen, bis sie weich ist. Schneller: 8–10 min in der Mikrowelle (800 W) vorgaren, dann nur 10 min in den Ofen.",
+   "Paprika würfeln, Frühlingszwiebel in Ringe schneiden (etwas Grün zum Bestreuen beiseitelegen). Bohnen und Mais abspülen.",
+   "Paprika in Rapsöl 4 min anbraten, Bohnen, Mais und den Großteil der Frühlingszwiebel zugeben. Mit je ½ TL Kreuzkümmel und geräuchertem Paprikapulver, Salz, Pfeffer und etwas Chili würzen, 3 min erhitzen.",
+   "Skyr mit Limettensaft, etwas Limettenabrieb, Salz und Pfeffer verrühren.",
+   "Süßkartoffel längs aufschneiden, Innenseite mit einer Gabel etwas auflockern und salzen. Bohnen-Gemüse daraufgeben, Feta darüberbröseln, mit Limetten-Skyr und Frühlingszwiebelgrün servieren."
+  ],
+  "hinweise": [
+   "Süßkartoffel roh wiegen; eine mittelgroße wiegt etwa 250–300 g. Bei 300 g sind es ca. +45 kcal.",
+   "Rest Kidneybohnen und Mais lassen sich in die Lasagne-Soße geben oder einfrieren.",
+   "Den restlichen Feta aus der Packung für den Kabeljau verwenden."
   ]
  },
  {
@@ -1451,93 +1440,125 @@
   ]
  },
  {
-  "id": "kw49-linseneintopf",
-  "arbeitszeit": 20,
+  "id": "kw49-gemuese-lasagne",
   "batch": "2026-KW49",
+  "reihenfolge": 3,
+  "titel": "Gemüse-Lasagne mit Sojahack & Skyr-Béchamel",
+  "portionen": 4,
+  "arbeitszeit": 30,
+  "gesamtzeit": 75,
   "eier": "keine",
-  "gesamtzeit": 55,
-  "hinweise": [
-   "Gut einzufrieren; hält 3–4 Tage im Kühlschrank und wird aufgewärmt sämiger.",
-   "Würstchen-Nährwerte schwanken je nach Marke stark (ca. 140–230 kcal/100 g) – in Yazio am besten per Barcode das gekaufte Produkt nehmen. Vegetarisch: Veggie-Wiener in gleicher Menge."
+  "tags": [
+   "vegetarisch",
+   "Ofen",
+   "Meal Prep"
   ],
   "naehrwerte_portion": {
-   "bst": 20,
-   "eiweiss": 30,
-   "fett": 14,
-   "kcal": 524,
-   "kh": 62
+   "kcal": 620,
+   "eiweiss": 47,
+   "kh": 69,
+   "fett": 12,
+   "bst": 16
   },
-  "portionen": 4,
-  "reihenfolge": 3,
-  "schritte": [
-   "Zwiebel, Karotten, Sellerie und Kartoffeln in 1 cm große Würfel schneiden, Lauch in Ringe. Linsen in einem Sieb abspülen.",
-   "Zwiebel, Karotten und Sellerie in Rapsöl 4 min anbraten, Tomatenmark 1 min mitrösten.",
-   "Linsen, Kartoffeln, Lauch, Brühe, 2 Lorbeerblätter und 1 TL Majoran zugeben. Aufkochen und halb zugedeckt 30–35 min köcheln, bis die Linsen weich sind; gelegentlich umrühren, bei Bedarf Wasser nachgießen.",
-   "Würstchen in Scheiben schneiden und die letzten 5 min im Eintopf erhitzen.",
-   "Lorbeer entfernen. Mit 2–3 EL Apfel- oder Rotweinessig, Salz, Pfeffer und 2–3 Tropfen Süßstoff (statt Zucker) süß-sauer abschmecken, Petersilie unterrühren."
-  ],
-  "tags": [
-   "Eintopf",
-   "Meal Prep",
-   "Hausmannskost"
-  ],
-  "titel": "Linseneintopf mit Geflügelwürstchen",
   "zutaten": [
    {
-    "einheit": "g",
-    "menge": 300,
-    "name": "Tellerlinsen (braune Linsen), trocken"
-   },
-   {
-    "einheit": "g",
-    "menge": 400,
-    "name": "Kartoffeln, mehligkochend, roh"
-   },
-   {
-    "einheit": "g",
-    "menge": 250,
-    "name": "Karotte"
-   },
-   {
-    "einheit": "g",
-    "menge": 200,
-    "name": "Lauch (Porree)"
-   },
-   {
-    "einheit": "g",
-    "menge": 150,
-    "name": "Knollensellerie"
-   },
-   {
-    "einheit": "g",
+    "name": "Sojagranulat (Sojahack), trocken",
     "menge": 100,
-    "name": "Zwiebel"
+    "einheit": "g"
    },
    {
-    "einheit": "g",
-    "menge": 10,
-    "name": "Rapsöl"
+    "name": "Gemüsebrühe (zubereitet)",
+    "menge": 300,
+    "einheit": "ml"
    },
    {
-    "einheit": "g",
-    "menge": 30,
-    "name": "Tomatenmark"
+    "name": "Zwiebel",
+    "menge": 100,
+    "einheit": "g"
    },
    {
-    "einheit": "ml",
-    "menge": 1500,
-    "name": "Gemüsebrühe (zubereitet)"
-   },
-   {
-    "einheit": "g",
+    "name": "Karotte",
     "menge": 200,
-    "name": "Geflügel-Wiener Würstchen"
+    "einheit": "g"
    },
    {
-    "einheit": "g",
+    "name": "Zucchini",
+    "menge": 300,
+    "einheit": "g"
+   },
+   {
+    "name": "Champignons",
+    "menge": 250,
+    "einheit": "g"
+   },
+   {
+    "name": "Knoblauch",
+    "menge": 6,
+    "einheit": "g"
+   },
+   {
+    "name": "Blattspinat TK",
+    "menge": 200,
+    "einheit": "g"
+   },
+   {
+    "name": "Passierte Tomaten",
+    "menge": 700,
+    "einheit": "g"
+   },
+   {
+    "name": "Tomatenmark",
+    "menge": 30,
+    "einheit": "g"
+   },
+   {
+    "name": "Rapsöl",
     "menge": 10,
-    "name": "Petersilie TK"
+    "einheit": "g"
+   },
+   {
+    "name": "Vollkorn-Lasagneplatten, trocken",
+    "menge": 200,
+    "einheit": "g"
+   },
+   {
+    "name": "Milch 1,5 %",
+    "menge": 500,
+    "einheit": "g"
+   },
+   {
+    "name": "Speisestärke",
+    "menge": 30,
+    "einheit": "g"
+   },
+   {
+    "name": "Skyr natur",
+    "menge": 250,
+    "einheit": "g"
+   },
+   {
+    "name": "Parmesan",
+    "menge": 30,
+    "einheit": "g"
+   },
+   {
+    "name": "Mozzarella light",
+    "menge": 125,
+    "einheit": "g"
    }
+  ],
+  "schritte": [
+   "Sojagranulat in der heißen Brühe 10 min quellen lassen. Spinat auftauen lassen (oder kurz in der Mikrowelle) und gut ausdrücken. Ofen auf 180 °C Umluft vorheizen.",
+   "Zwiebel, Karotte und Zucchini fein würfeln (oder im Zerkleinerer hacken), Champignons in Scheiben schneiden, Knoblauch hacken.",
+   "Sojahack in Rapsöl kräftig anbraten, bis es Röstaromen hat. Zwiebel, Karotte, Zucchini und Champignons 5 min mitbraten, Tomatenmark 1 min mitrösten. Passierte Tomaten, 150 ml Wasser, je 1 TL Oregano und Basilikum, Salz, Pfeffer zugeben und 5 min köcheln. Bei Säure 1–2 Tropfen Süßstoff.",
+   "Béchamel: Speisestärke mit etwas kalter Milch glattrühren. Restliche Milch aufkochen, Stärke einrühren, unter Rühren 1 min köcheln. Vom Herd nehmen, Skyr und Parmesan unterrühren, mit Salz, Pfeffer und Muskat würzen.",
+   "In eine Auflaufform (ca. 20 × 30 cm) schichten: etwas Tomatensoße, Lasagneplatten, Soße, Spinat, Béchamel – dreimal wiederholen, mit Soße und Béchamel abschließen. Mozzarella zerzupfen und darauf verteilen.",
+   "Abgedeckt (Alufolie) 25 min backen, dann ohne Folie 15–20 min goldbraun backen. 10 min ruhen lassen, dann in 4 Stücke schneiden."
+  ],
+  "hinweise": [
+   "Die Soße muss recht flüssig sein, damit die Platten ohne Vorkochen garen.",
+   "Meal Prep: hält 3–4 Tage im Kühlschrank und lässt sich portionsweise einfrieren.",
+   "Skyr erst vom Herd genommen unterrühren, sonst flockt er."
   ]
  }
 ]
