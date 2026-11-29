@@ -729,7 +729,7 @@
    "Am Tag (10 min): Bergkäse mit dem Sparschäler in dünne Späne hobeln. Birnen vierteln, entkernen, in dünne Spalten schneiden. Feldsalat und Birne auf Teller verteilen, Käsespäne und Walnüsse darüberstreuen, Dressing kräftig schütteln und darüberträufeln."
   ],
   "hinweise": [
-   "Zeitplan Menü 1 (Annahme: 25.12.): ca. 20.12. Fleisch einlegen, Walnüsse und Mandeln rösten · 22.12. Rotkohl, Dressing, Glühwein-Kirschen · 23.12. Sauerbraten schmoren · 24.12. Kloß-Kartoffeln kochen, Feldsalat waschen · am Tag ca. 45 min aktiv: Klöße, Soße fertigstellen und Fleisch erwärmen, Rotkohl und Kirschen erwärmen, Salat anrichten.",
+   "Zeitplan Menü 1 (Annahme: 25.12.): ca. 20.12. Fleisch einlegen, Walnüsse und Kürbiskerne karamellisieren · 21.12. Kürbiskernparfait einfrieren · 22.12. Rotkohl, Dressing · 23.12. Sauerbraten schmoren · 24.12. Kloß-Kartoffeln kochen, Feldsalat waschen · am Tag ca. 40 min aktiv: Klöße, Soße fertigstellen und Fleisch erwärmen, Rotkohl erwärmen, Salat und Parfait anrichten.",
    "Käse: gut gereifter Bergkäse oder Comté (12+ Monate) – nussig, passt zu Walnuss und Birne. Mildere Alternative: Parmesan.",
    "Wein: Riesling trocken bis feinherb mit lebendiger Säure – die Säure passt zum Dressing, eine Spur Restsüße fängt Birne und karamellisierte Nüsse auf; der nussig-salzige Bergkäse braucht keine deutliche Süße mehr. Alternativen: Silvaner, Weißburgunder. Tipps: Dr. Loosen Grauschiefer Riesling feinherb (Mosel, ca. 13 €), Dr. Loosen Blauschiefer Riesling trocken (Mosel, ca. 13 €)."
   ],
@@ -961,74 +961,67 @@
   "batch": "2026-KW47-Weihnachten"
  },
  {
-  "id": "xmas-gluehwein-kirschen-eis",
+  "id": "xmas-kuerbiskernparfait",
   "reihenfolge": 5,
-  "titel": "Tag 1 · Dessert: Warme Glühwein-Kirschen mit Vanilleeis & gerösteten Mandeln",
-  "portionen": 3,
-  "arbeitszeit": 15,
-  "gesamtzeit": 25,
-  "eier": "keine",
+  "titel": "Tag 1 · Dessert: Kürbiskernparfait mit karamellisierten Kürbiskernen",
+  "portionen": 6,
+  "arbeitszeit": 25,
+  "gesamtzeit": 385,
+  "eier": "nur in der Parfaitmasse (aufgeschlagen, nicht sichtbar)",
   "tags": [
    "Weihnachten",
    "Dessert",
    "vegetarisch",
-   "vorbereitbar"
+   "vorbereitbar",
+   "einfrierbar"
   ],
   "batch": "2026-KW47-Weihnachten",
   "naehrwerte_portion": {
-   "kcal": 452,
-   "eiweiss": 6,
-   "kh": 65,
-   "fett": 14,
-   "bst": 2
+   "kcal": 345,
+   "eiweiss": 5,
+   "kh": 19,
+   "fett": 28,
+   "bst": 0
   },
   "zutaten": [
    {
-    "name": "Schattenmorellen, abgetropft (Glas)",
-    "menge": 350,
+    "name": "Schlagsahne 30 %",
+    "menge": 325,
     "einheit": "g"
-   },
-   {
-    "name": "Kirschsaft aus dem Glas",
-    "menge": 200,
-    "einheit": "ml"
-   },
-   {
-    "name": "Rotwein trocken",
-    "menge": 150,
-    "einheit": "ml"
    },
    {
     "name": "Zucker",
-    "menge": 30,
+    "menge": 100,
     "einheit": "g"
    },
    {
-    "name": "Speisestärke",
-    "menge": 15,
+    "name": "Eigelb",
+    "menge": 50,
     "einheit": "g"
    },
    {
-    "name": "Vanilleeis",
-    "menge": 300,
+    "name": "Kürbiskernöl",
+    "menge": 37,
     "einheit": "g"
    },
    {
-    "name": "Mandelblättchen",
-    "menge": 20,
+    "name": "Kürbiskerne",
+    "menge": 40,
     "einheit": "g"
    }
   ],
   "schritte": [
-   "Bis 7 Tage vorher: Mandelblättchen in einer Pfanne ohne Fett goldbraun rösten, abkühlen lassen und luftdicht lagern.",
-   "Bis 3 Tage vorher: Kirschen in ein Sieb gießen und 200 ml Saft auffangen. Saft, Rotwein, Zucker, 1 Zimtstange, 2 Nelken, 1 Sternanis und 2 Streifen Schale der Bio-Orange (mit dem Sparschäler) aufkochen und 10 min leise köcheln lassen.",
-   "Gewürze und Schale entfernen. Speisestärke mit 3 EL kaltem Wasser glatt rühren, einrühren und 1 min köcheln lassen, bis der Sud sämig ist. Kirschen unterheben, abkühlen lassen, in ein Glas füllen und kühl stellen.",
-   "Am Tag (5 min): Kirschen in einem kleinen Topf erwärmen, nicht kochen. Je 2 Kugeln Vanilleeis in Schalen geben, warme Kirschen darüber verteilen und mit Mandeln bestreuen."
+   "Bis 7 Tage vorher – Kerne: 20 g Zucker in einer Pfanne hellbraun schmelzen, 40 g Kürbiskerne unterschwenken, mit einer Prise Salz auf Backpapier verteilen und abkühlen lassen. Grob hacken und luftdicht lagern (gut zusammen mit den Walnüssen für den Salat).",
+   "Bis 7 Tage vorher, spätestens am Vortag – Parfait: Eine kleine Kastenform (ca. 20 cm) mit Frischhaltefolie auslegen, überstehen lassen; eine Silikonform braucht keine Folie. 325 g Sahne halbsteif schlagen und kühl stellen.",
+   "3 Eigelb (50 g), 80 g Zucker und 1 Prise Salz in einer Metallschüssel über einem heißen, nicht kochenden Wasserbad mit dem Handrührgerät 5–8 min hell und schaumig aufschlagen, bis die Masse deutlich dicklich wird. Vom Wasserbad nehmen und weiterschlagen, bis sie vollständig abgekühlt ist (geht schneller, wenn die Schüssel in kaltem Wasser steht).",
+   "Das Kürbiskernöl und ⅓ der Sahne mit dem Schneebesen einrühren. Diese Masse zur restlichen Sahne geben und mit dem Teigschaber vorsichtig unterheben.",
+   "In die Form füllen, glatt streichen, abdecken und mindestens 6 Stunden, besser über Nacht, einfrieren.",
+   "Am Tag (5 min): Parfait 10 min antauen lassen, mithilfe der Folie aus der Form ziehen und in 6 Scheiben schneiden. 3 Scheiben anrichten, den Rest sofort wieder einfrieren. Mit karamellisierten Kürbiskernen, ein paar Tropfen Kürbiskernöl und wenig grobem Meersalz servieren."
   ],
   "hinweise": [
-   "Den Rotwein aus der Flasche für die Sauerbraten-Marinade nehmen (500 ml dort, 150 ml hier) – eine Flasche reicht für beides.",
-   "Yazio: Rotwein mit eintragen, der Alkohol verkocht nur teilweise. Alkoholfrei: Wein durch Kirschsaft ersetzen.",
-   "Wein: süßer, fruchtbetonter Rotwein mit dunkler Kirsch- und Beerenfrucht, aufgespritet – er muss süßer sein als der Kirschsud; trockener Rotwein schmeckt daneben sauer und bitter. Stil: Late Bottled Vintage oder Ruby Port, Banyuls Rimage. Tipps: Taylor's Late Bottled Vintage Port (ca. 19 €), Domaine du Traginer Banyuls Rimage (Roussillon, ca. 20–50 €, Preis in DE nicht geprüft)."
+   "Rezept nach @annasrenfred (Instagram), halbe Menge des Originals. Ergibt 6 Scheiben; der Rest hält eingefroren 3–4 Wochen.",
+   "Yazio: 1 Portion = 1 Scheibe, karamellisierte Kerne sind enthalten. Kürbiskernöl zum Beträufeln separat tracken (1 TL = 5 g ≈ 45 kcal).",
+   "Wein: süß und aufgespritet bzw. edelsüß, mit Nuss-, Karamell- und Röstaromen und kräftiger Säure – die Säure schneidet durch Sahne und Öl, die Nussigkeit greift das Kürbiskernöl auf. Stil: Madeira Malmsey, Tokaji Aszú, 10 Jahre alter Tawny Port. Tipps: Blandy's 5 Years Malmsey (Madeira, ca. 15–31 €, Preis in DE nicht geprüft), Royal Tokaji 5 Puttonyos Blue Label (0,5 l, ca. 30–35 €). Der Tawny vom zweiten Tag passt ebenfalls – dann reicht eine Flasche für beide Desserts."
   ]
  },
  {
@@ -1273,9 +1266,8 @@
    "Kurz vor dem Servieren Kakao mit ½ TL Zimt mischen und darüberstäuben."
   ],
   "hinweise": [
-   "Die Bio-Orange teilen sich Kirschen (Schale) und Tiramisu (Abrieb von ½ Orange).",
    "Yazio: Espresso nicht eintragen; Likör bei Verwendung separat tracken (2 EL ≈ 30 g ≈ 90 kcal gesamt).",
-   "Wein: süß, gereift, mit Nuss-, Karamell- und Orangenschalen-Aromen – greift Espresso und Orangenabrieb auf. Stil: 10 Jahre alter Tawny Port; Alternativen: Marsala Superiore, Vin Santo. Tipps: Taylor's 10 Years Old Tawny (ca. 21–33 €), Graham's 10 Years Old Tawny (ca. 30–37 €, Preis in DE nicht geprüft). Leicht gekühlt bei 12–14 °C servieren; geöffnet hält die Flasche mehrere Wochen."
+   "Wein: süß, gereift, mit Nuss-, Karamell- und Orangenschalen-Aromen – greift Espresso und Orangenabrieb auf. Stil: 10 Jahre alter Tawny Port; Alternativen: Marsala Superiore, Vin Santo. Tipps: Taylor's 10 Years Old Tawny (ca. 21–33 €), Graham's 10 Years Old Tawny (ca. 30–37 €, Preis in DE nicht geprüft). Leicht gekühlt bei 12–14 °C servieren; geöffnet hält die Flasche mehrere Wochen und passt auch zum Kürbiskernparfait am ersten Tag."
   ]
  }
 ]
