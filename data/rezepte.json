@@ -654,7 +654,7 @@
  {
   "id": "xmas-feldsalat-birne-walnuss",
   "reihenfolge": 1,
-  "titel": "Tag 1 · Vorspeise: Feldsalat mit Birne, karamellisierten Walnüssen & Blauschimmelkäse",
+  "titel": "Tag 1 · Vorspeise: Feldsalat mit Birne, karamellisierten Walnüssen & Bergkäse",
   "portionen": 3,
   "arbeitszeit": 25,
   "gesamtzeit": 25,
@@ -692,8 +692,8 @@
     "einheit": "g"
    },
    {
-    "name": "Blauschimmelkäse (z. B. Gorgonzola dolce)",
-    "menge": 75,
+    "name": "Bergkäse, gehobelt",
+    "menge": 60,
     "einheit": "g"
    },
    {
@@ -726,17 +726,18 @@
    "Bis 7 Tage vorher – Walnüsse: Zucker in einer Pfanne hellbraun schmelzen, Butter und Walnüsse zugeben, 1–2 min schwenken, mit einer Prise Salz auf Backpapier verteilen und auskühlen lassen. Grob hacken, luftdicht lagern.",
    "Bis 3 Tage vorher – Dressing: Schalotte sehr fein würfeln, mit Essig, Senf, Honig, Salz und Pfeffer verrühren, Öl unterschlagen. In ein Schraubglas füllen und kühl stellen.",
    "Am Vortag: Feldsalat putzen, waschen, trockenschleudern und mit Küchenpapier in einer Box kühl lagern.",
-   "Am Tag (10 min): Birnen vierteln, entkernen, in dünne Spalten schneiden. Feldsalat und Birne auf Teller verteilen, Käse darüberbröseln, Walnüsse darüberstreuen, Dressing kräftig schütteln und darüberträufeln."
+   "Am Tag (10 min): Bergkäse mit dem Sparschäler in dünne Späne hobeln. Birnen vierteln, entkernen, in dünne Spalten schneiden. Feldsalat und Birne auf Teller verteilen, Käsespäne und Walnüsse darüberstreuen, Dressing kräftig schütteln und darüberträufeln."
   ],
   "hinweise": [
-   "Zeitplan Menü 1 (Annahme: 25.12.): ca. 20.12. Fleisch einlegen, Walnüsse rösten · 22.12. Rotkohl, Dressing · 23.12. Sauerbraten schmoren · 24.12. Panna cotta, Kloß-Kartoffeln kochen, Feldsalat waschen · am Tag ca. 50 min aktiv: Klöße, Soße fertigstellen und Fleisch erwärmen, Rotkohl erwärmen, Salat und Obstsalat anrichten.",
-   "Wein: Riesling mit etwas Restsüße und lebendiger Säure (Kabinett oder feinherb) – die Süße fängt Birne und Blauschimmel auf, die Säure passt zum Dressing. Alternativen: Silvaner, Scheurebe. Tipps: Dr. Loosen Ürziger Würzgarten Riesling Kabinett (Mosel, ca. 15,50 €), Dr. Loosen Grauschiefer Riesling feinherb (ca. 13 €)."
+   "Zeitplan Menü 1 (Annahme: 25.12.): ca. 20.12. Fleisch einlegen, Walnüsse und Mandeln rösten · 22.12. Rotkohl, Dressing, Glühwein-Kirschen · 23.12. Sauerbraten schmoren · 24.12. Kloß-Kartoffeln kochen, Feldsalat waschen · am Tag ca. 45 min aktiv: Klöße, Soße fertigstellen und Fleisch erwärmen, Rotkohl und Kirschen erwärmen, Salat anrichten.",
+   "Käse: gut gereifter Bergkäse oder Comté (12+ Monate) – nussig, passt zu Walnuss und Birne. Mildere Alternative: Parmesan.",
+   "Wein: Riesling trocken bis feinherb mit lebendiger Säure – die Säure passt zum Dressing, eine Spur Restsüße fängt Birne und karamellisierte Nüsse auf; der nussig-salzige Bergkäse braucht keine deutliche Süße mehr. Alternativen: Silvaner, Weißburgunder. Tipps: Dr. Loosen Grauschiefer Riesling feinherb (Mosel, ca. 13 €), Dr. Loosen Blauschiefer Riesling trocken (Mosel, ca. 13 €)."
   ],
   "naehrwerte_portion": {
-   "kcal": 390,
-   "eiweiss": 9,
+   "kcal": 386,
+   "eiweiss": 10,
    "kh": 22,
-   "fett": 29,
+   "fett": 28,
    "bst": 5
   },
   "batch": "2026-KW47-Weihnachten"
@@ -960,12 +961,12 @@
   "batch": "2026-KW47-Weihnachten"
  },
  {
-  "id": "xmas-panna-cotta-orange",
+  "id": "xmas-gluehwein-kirschen-eis",
   "reihenfolge": 5,
-  "titel": "Tag 1 · Dessert: Vanille-Panna-cotta mit Orangen-Granatapfel-Salat",
+  "titel": "Tag 1 · Dessert: Warme Glühwein-Kirschen mit Vanilleeis & gerösteten Mandeln",
   "portionen": 3,
-  "arbeitszeit": 25,
-  "gesamtzeit": 270,
+  "arbeitszeit": 15,
+  "gesamtzeit": 25,
   "eier": "keine",
   "tags": [
    "Weihnachten",
@@ -973,62 +974,62 @@
    "vegetarisch",
    "vorbereitbar"
   ],
+  "batch": "2026-KW47-Weihnachten",
+  "naehrwerte_portion": {
+   "kcal": 452,
+   "eiweiss": 6,
+   "kh": 65,
+   "fett": 14,
+   "bst": 2
+  },
   "zutaten": [
    {
-    "name": "Schlagsahne 30 %",
+    "name": "Schattenmorellen, abgetropft (Glas)",
+    "menge": 350,
+    "einheit": "g"
+   },
+   {
+    "name": "Kirschsaft aus dem Glas",
+    "menge": 200,
+    "einheit": "ml"
+   },
+   {
+    "name": "Rotwein trocken",
+    "menge": 150,
+    "einheit": "ml"
+   },
+   {
+    "name": "Zucker",
+    "menge": 30,
+    "einheit": "g"
+   },
+   {
+    "name": "Speisestärke",
+    "menge": 15,
+    "einheit": "g"
+   },
+   {
+    "name": "Vanilleeis",
     "menge": 300,
     "einheit": "g"
    },
    {
-    "name": "Milch 3,5 %",
-    "menge": 100,
-    "einheit": "g"
-   },
-   {
-    "name": "Zucker",
-    "menge": 40,
-    "einheit": "g"
-   },
-   {
-    "name": "Blattgelatine",
-    "menge": 5,
-    "einheit": "g"
-   },
-   {
-    "name": "Orange, Fruchtfleisch (Filets)",
-    "menge": 220,
-    "einheit": "g"
-   },
-   {
-    "name": "Granatapfelkerne",
-    "menge": 60,
-    "einheit": "g"
-   },
-   {
-    "name": "Pistazienkerne",
-    "menge": 15,
+    "name": "Mandelblättchen",
+    "menge": 20,
     "einheit": "g"
    }
   ],
   "schritte": [
-   "Bis 2 Tage vorher: 3 Blatt Gelatine 5 min in kaltem Wasser einweichen. 1 Vanilleschote längs aufschneiden, Mark herauskratzen.",
-   "Sahne, Milch, 35 g Zucker, Vanillemark und Schote aufkochen, 5 min leise köcheln lassen, vom Herd nehmen und die Schote entfernen.",
-   "Gelatine ausdrücken und in der heißen Sahne auflösen. In 3 Gläser füllen, abkühlen lassen und mind. 4 h, besser über Nacht, kalt stellen.",
-   "Am Tag (10 min, gern schon morgens): 2 Orangen so schälen, dass die weiße Haut mit entfernt wird, filetieren und den Saft auffangen. Filets mit Saft, Granatapfelkernen, 5 g Zucker und 1 Prise Zimt mischen und kühl stellen.",
-   "Vor dem Servieren den Obstsalat auf die Panna cotta geben und mit gehackten Pistazien bestreuen."
+   "Bis 7 Tage vorher: Mandelblättchen in einer Pfanne ohne Fett goldbraun rösten, abkühlen lassen und luftdicht lagern.",
+   "Bis 3 Tage vorher: Kirschen in ein Sieb gießen und 200 ml Saft auffangen. Saft, Rotwein, Zucker, 1 Zimtstange, 2 Nelken, 1 Sternanis und 2 Streifen Schale der Bio-Orange (mit dem Sparschäler) aufkochen und 10 min leise köcheln lassen.",
+   "Gewürze und Schale entfernen. Speisestärke mit 3 EL kaltem Wasser glatt rühren, einrühren und 1 min köcheln lassen, bis der Sud sämig ist. Kirschen unterheben, abkühlen lassen, in ein Glas füllen und kühl stellen.",
+   "Am Tag (5 min): Kirschen in einem kleinen Topf erwärmen, nicht kochen. Je 2 Kugeln Vanilleeis in Schalen geben, warme Kirschen darüber verteilen und mit Mandeln bestreuen."
   ],
   "hinweise": [
-   "Fruchtig-frischer Abschluss nach dem kräftigen Sauerbraten.",
-   "Wein: süß, leicht und frisch – der Wein muss süßer sein als das Dessert, seine Säure passt zur Orange. Rebsorten: Moscato (Moscato d'Asti), Riesling Spätlese oder Auslese. Tipps: Paolo Saracco Moscato d'Asti (Piemont, nur ca. 5–6 % vol., Preis in DE nicht geprüft, meist ca. 12–18 €), Dr. Loosen Wehlener Sonnenuhr Riesling Spätlese (Mosel, Preis nicht geprüft)."
-  ],
-  "naehrwerte_portion": {
-   "kcal": 450,
-   "eiweiss": 7,
-   "kh": 28,
-   "fett": 34,
-   "bst": 2
-  },
-  "batch": "2026-KW47-Weihnachten"
+   "Den Rotwein aus der Flasche für die Sauerbraten-Marinade nehmen (500 ml dort, 150 ml hier) – eine Flasche reicht für beides.",
+   "Yazio: Rotwein mit eintragen, der Alkohol verkocht nur teilweise. Alkoholfrei: Wein durch Kirschsaft ersetzen.",
+   "Wein: süßer, fruchtbetonter Rotwein mit dunkler Kirsch- und Beerenfrucht, aufgespritet – er muss süßer sein als der Kirschsud; trockener Rotwein schmeckt daneben sauer und bitter. Stil: Late Bottled Vintage oder Ruby Port, Banyuls Rimage. Tipps: Taylor's Late Bottled Vintage Port (ca. 19 €), Domaine du Traginer Banyuls Rimage (Roussillon, ca. 20–50 €, Preis in DE nicht geprüft)."
+  ]
  },
  {
   "id": "xmas-maronensuppe-apfel",
@@ -1194,7 +1195,7 @@
   "hinweise": [
    "Lachs als gleichmäßig dickes Mittelstück kaufen; wegen der Feiertage am besten tiefgekühlt oder vakuumiert mit ausreichendem Mindesthaltbarkeitsdatum.",
    "Ei nur als Glasur auf dem Teig – keine sichtbaren Eier.",
-   "Wein: trockener Weißwein mit guter Säure und etwas Schmelz – die Säure balanciert Blätterteig und Crème fraîche, Frucht und Mineralik passen zum Lachs; kein kräftiger Holzton (beißt sich mit Senf und Dill). Rebsorten: Chardonnay (Chablis), Weißburgunder; alternativ Spätburgunder Blanc de Noirs. Tipps: Domaine William Fèvre Chablis (Burgund, ca. 30–35 €, Preis in DE nicht geprüft), Dr. Heger Ihringer Winklerberg Weißburgunder Erste Lage (Kaiserstuhl, ca. 10–20 €)."
+   "Wein: trockener Weißwein mit guter Säure und etwas Schmelz – die Säure balanciert Blätterteig und Crème fraîche, Frucht und Mineralik passen zum Lachs; kein kräftiger Holzton (beißt sich mit Senf und Dill). Rebsorten: Chardonnay (Chablis), Weißburgunder, Turbiana (Lugana); alternativ Spätburgunder Blanc de Noirs. Tipps: Domaine William Fèvre Chablis (Burgund, ca. 30–35 €, Preis in DE nicht geprüft), Dr. Heger Ihringer Winklerberg Weißburgunder Erste Lage (Kaiserstuhl, ca. 10–20 €), Ca' Lojera Lugana Superiore (Gardasee, 24 Monate großes Holzfass, ca. 21–27 €, bei 10–12 °C servieren)."
   ],
   "naehrwerte_portion": {
    "kcal": 1012,
@@ -1206,20 +1207,27 @@
   "batch": "2026-KW47-Weihnachten"
  },
  {
-  "id": "xmas-spekulatius-tiramisu",
+  "id": "xmas-tiramisu-orange-zimt",
   "reihenfolge": 8,
-  "titel": "Tag 2 · Dessert: Spekulatius-Tiramisu (ohne Ei)",
+  "titel": "Tag 2 · Dessert: Orangen-Zimt-Tiramisu (Creme ohne Ei)",
   "portionen": 3,
   "arbeitszeit": 20,
   "gesamtzeit": 380,
-  "eier": "keine",
+  "eier": "nur in Löffelbiskuits (verbacken)",
   "tags": [
    "Weihnachten",
    "Dessert",
    "vegetarisch",
-   "vorbereitbar",
-   "ohne Ei"
+   "vorbereitbar"
   ],
+  "batch": "2026-KW47-Weihnachten",
+  "naehrwerte_portion": {
+   "kcal": 554,
+   "eiweiss": 11,
+   "kh": 42,
+   "fett": 38,
+   "bst": 1
+  },
   "zutaten": [
    {
     "name": "Mascarpone",
@@ -1247,8 +1255,8 @@
     "einheit": "g"
    },
    {
-    "name": "Gewürzspekulatius",
-    "menge": 100,
+    "name": "Löffelbiskuits",
+    "menge": 90,
     "einheit": "g"
    },
    {
@@ -1258,23 +1266,16 @@
    }
   ],
   "schritte": [
-   "Bis 2 Tage vorher (mind. 6 h vorher): 120 ml Espresso oder sehr starken Kaffee kochen und abkühlen lassen, nach Belieben 2 EL Amaretto oder Rum zugeben.",
-   "Sahne steif schlagen. Mascarpone, Quark, Puderzucker und Vanillezucker glatt rühren, Sahne unterheben.",
-   "Die Hälfte der Spekulatius kurz in den Espresso tauchen und in 3 Gläser oder eine kleine Form legen, die Hälfte der Creme daraufgeben. Mit restlichen Spekulatius und Creme wiederholen.",
+   "Bis 2 Tage vorher (mind. 6 h vorher): 150 ml Espresso oder sehr starken Kaffee kochen und abkühlen lassen, nach Belieben 2 EL Amaretto oder Orangenlikör zugeben.",
+   "Sahne steif schlagen. Mascarpone, Quark, Puderzucker, Vanillezucker und den Abrieb von ½ Bio-Orange glatt rühren, Sahne unterheben.",
+   "Die Hälfte der Löffelbiskuits kurz in den Espresso tauchen (nur 1–2 Sekunden, sonst zerfallen sie) und in 3 Gläser oder eine kleine Form legen, die Hälfte der Creme daraufgeben. Mit restlichen Biskuits und Creme wiederholen.",
    "Abgedeckt mind. 6 h, besser über Nacht, kühlen.",
-   "Kurz vor dem Servieren mit Kakao bestäuben, nach Wunsch einen zerbröselten Spekulatius darüberstreuen."
+   "Kurz vor dem Servieren Kakao mit ½ TL Zimt mischen und darüberstäuben."
   ],
   "hinweise": [
-   "Yazio: Espresso nicht eintragen; Amaretto bei Verwendung separat tracken (2 EL ≈ 30 g ≈ 90 kcal gesamt).",
-   "Wein: süß, gereift, mit Nuss-, Karamell- und Trockenfruchtaromen – greift Espresso und Spekulatiusgewürze auf. Stil: 10 Jahre alter Tawny Port; Alternativen: Marsala Superiore, Vin Santo. Tipps: Taylor's 10 Years Old Tawny (ca. 21–33 €), Graham's 10 Years Old Tawny (ca. 30–37 €, Preis in DE nicht geprüft). Leicht gekühlt bei 12–14 °C servieren; geöffnet hält die Flasche mehrere Wochen."
-  ],
-  "naehrwerte_portion": {
-   "kcal": 600,
-   "eiweiss": 11,
-   "kh": 41,
-   "fett": 43,
-   "bst": 1
-  },
-  "batch": "2026-KW47-Weihnachten"
+   "Die Bio-Orange teilen sich Kirschen (Schale) und Tiramisu (Abrieb von ½ Orange).",
+   "Yazio: Espresso nicht eintragen; Likör bei Verwendung separat tracken (2 EL ≈ 30 g ≈ 90 kcal gesamt).",
+   "Wein: süß, gereift, mit Nuss-, Karamell- und Orangenschalen-Aromen – greift Espresso und Orangenabrieb auf. Stil: 10 Jahre alter Tawny Port; Alternativen: Marsala Superiore, Vin Santo. Tipps: Taylor's 10 Years Old Tawny (ca. 21–33 €), Graham's 10 Years Old Tawny (ca. 30–37 €, Preis in DE nicht geprüft). Leicht gekühlt bei 12–14 °C servieren; geöffnet hält die Flasche mehrere Wochen."
+  ]
  }
 ]
