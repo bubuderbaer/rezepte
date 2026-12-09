@@ -18,11 +18,14 @@
   "xmas-tiramisu-orange-zimt",
   "kw49-gefuellte-suesskartoffel",
   "kw49-kabeljau-blech",
-  "kw49-gemuese-lasagne"
+  "kw49-gemuese-lasagne",
+  "kw50-haehnchen-fajita-blech",
+  "kw50-bohnen-wirsing-eintopf"
  ],
  "listen": [
   "2026-KW46",
   "2026-KW47-Weihnachten",
-  "2026-KW49"
+  "2026-KW49",
+  "2026-KW50"
  ]
 }

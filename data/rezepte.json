@@ -1560,5 +1560,192 @@
    "Meal Prep: hält 3–4 Tage im Kühlschrank und lässt sich portionsweise einfrieren.",
    "Skyr erst vom Herd genommen unterrühren, sonst flockt er."
   ]
+ },
+ {
+  "id": "kw50-haehnchen-fajita-blech",
+  "arbeitszeit": 15,
+  "batch": "2026-KW50",
+  "eier": "keine",
+  "gesamtzeit": 35,
+  "hinweise": [
+   "Wraps: 2 Stück à ca. 60 g – in Yazio das konkrete Produkt wählen, die Gewichte schwanken je Marke.",
+   "Ohne Wrap ca. 465 kcal pro Portion.",
+   "Hähnchenstreifen nicht zu dünn schneiden, sonst werden sie bei 220 °C trocken."
+  ],
+  "naehrwerte_portion": {
+   "bst": 21,
+   "eiweiss": 59,
+   "fett": 13,
+   "kcal": 643,
+   "kh": 68
+  },
+  "portionen": 2,
+  "reihenfolge": 1,
+  "schritte": [
+   "Ofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vorheizen. Hähnchen in ca. 1,5 cm breite Streifen schneiden, Paprika in Streifen, Zwiebel in Spalten.",
+   "Alles auf dem Blech mit Rapsöl und Fajita-Gewürz mischen: je 1 TL Paprikapulver edelsüß und Kreuzkümmel, ½ TL geräuchertes Paprikapulver, ½ TL Knoblauchpulver, ½ TL Oregano, Chili nach Geschmack, Salz. 20 min backen.",
+   "Kidneybohnen abspülen und abtropfen lassen; nach 10 min Backzeit aufs Blech geben und alles einmal durchmischen.",
+   "Skyr mit Limettensaft, etwas Limettenabrieb, Salz und einer Prise Kreuzkümmel glattrühren. Romanasalat in Streifen schneiden.",
+   "Wraps die letzten 2 min im Ofen (oder in der trockenen Pfanne) erwärmen. Je einen Wrap füllen, den Rest als Bowl auf dem Salat essen, mit Limetten-Skyr toppen."
+  ],
+  "tags": [
+   "Hähnchen",
+   "Ofen",
+   "Tex-Mex"
+  ],
+  "titel": "Hähnchen-Fajitas vom Blech mit Kidneybohnen & Limetten-Skyr",
+  "zutaten": [
+   {
+    "einheit": "g",
+    "menge": 250,
+    "name": "Hähnchenbrustfilet, roh"
+   },
+   {
+    "einheit": "g",
+    "menge": 200,
+    "name": "Paprika rot"
+   },
+   {
+    "einheit": "g",
+    "menge": 200,
+    "name": "Paprika gelb"
+   },
+   {
+    "einheit": "g",
+    "menge": 120,
+    "name": "Rote Zwiebel"
+   },
+   {
+    "einheit": "g",
+    "menge": 240,
+    "name": "Kidneybohnen, abgetropft"
+   },
+   {
+    "einheit": "g",
+    "menge": 10,
+    "name": "Rapsöl"
+   },
+   {
+    "einheit": "g",
+    "menge": 120,
+    "name": "Vollkorn-Wraps (Tortillas)"
+   },
+   {
+    "einheit": "g",
+    "menge": 200,
+    "name": "Skyr natur"
+   },
+   {
+    "einheit": "g",
+    "menge": 15,
+    "name": "Limettensaft"
+   },
+   {
+    "einheit": "g",
+    "menge": 150,
+    "name": "Romanasalat"
+   }
+  ]
+ },
+ {
+  "id": "kw50-bohnen-wirsing-eintopf",
+  "arbeitszeit": 20,
+  "batch": "2026-KW50",
+  "eier": "keine",
+  "gesamtzeit": 35,
+  "hinweise": [
+   "Bohnen: 2 Dosen à 400 g (je ca. 250 g abgetropft).",
+   "Lässt sich gut doppelt kochen und einfrieren – Topping erst beim Servieren.",
+   "Am nächsten Tag noch besser; ggf. etwas Wasser zugeben, der Eintopf dickt nach."
+  ],
+  "naehrwerte_portion": {
+   "bst": 27,
+   "eiweiss": 41,
+   "fett": 12,
+   "kcal": 614,
+   "kh": 73
+  },
+  "portionen": 2,
+  "reihenfolge": 2,
+  "schritte": [
+   "Zwiebel, Karotte und Sellerie fein würfeln, Knoblauch hacken, Kartoffeln in 1-cm-Würfel schneiden. Wirsing vom Strunk befreien und in Streifen schneiden.",
+   "Olivenöl im Topf erhitzen, Zwiebel, Karotte und Sellerie 5 min anschwitzen. Knoblauch und Tomatenmark 1 min mitrösten.",
+   "Kartoffeln, Tomaten, Brühe, je 1 TL Rosmarin und Thymian, 1 Lorbeerblatt und etwas Chiliflocken zugeben, aufkochen und 10 min köcheln.",
+   "Bohnen abspülen; ein Drittel mit der Gabel zerdrücken (macht den Eintopf sämig). Alle Bohnen und den Wirsing zugeben, weitere 10 min köcheln. Mit Salz, Pfeffer und einem Spritzer Essig oder Zitrone abschmecken.",
+   "Parmesan fein reiben, die Hälfte mit Skyr und Pfeffer verrühren. Eintopf mit dem Parmesan-Skyr servieren, restlichen Parmesan darüberstreuen."
+  ],
+  "tags": [
+   "Vegetarisch",
+   "Eintopf",
+   "Meal Prep"
+  ],
+  "titel": "Toskanischer Bohnen-Wirsing-Eintopf mit Parmesan-Skyr",
+  "zutaten": [
+   {
+    "einheit": "g",
+    "menge": 500,
+    "name": "Weiße Bohnen, abgetropft"
+   },
+   {
+    "einheit": "g",
+    "menge": 300,
+    "name": "Wirsing"
+   },
+   {
+    "einheit": "g",
+    "menge": 150,
+    "name": "Karotte"
+   },
+   {
+    "einheit": "g",
+    "menge": 100,
+    "name": "Staudensellerie"
+   },
+   {
+    "einheit": "g",
+    "menge": 80,
+    "name": "Zwiebel"
+   },
+   {
+    "einheit": "g",
+    "menge": 6,
+    "name": "Knoblauch"
+   },
+   {
+    "einheit": "g",
+    "menge": 200,
+    "name": "Kartoffeln, festkochend, roh"
+   },
+   {
+    "einheit": "g",
+    "menge": 400,
+    "name": "Gehackte Tomaten (Dose)"
+   },
+   {
+    "einheit": "g",
+    "menge": 20,
+    "name": "Tomatenmark"
+   },
+   {
+    "einheit": "ml",
+    "menge": 500,
+    "name": "Gemüsebrühe (zubereitet)"
+   },
+   {
+    "einheit": "g",
+    "menge": 10,
+    "name": "Olivenöl"
+   },
+   {
+    "einheit": "g",
+    "menge": 30,
+    "name": "Parmesan"
+   },
+   {
+    "einheit": "g",
+    "menge": 150,
+    "name": "Skyr natur"
+   }
+  ]
  }
 ]

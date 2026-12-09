@@ -206,5 +206,60 @@
    }
   ],
   "titel": "KW 49/2026 – 3 Rezepte (1 + 2 + 4 Portionen)"
+ },
+ {
+  "id": "2026-KW50",
+  "batch": "2026-KW50",
+  "titel": "KW 50 – Fajitas & Bohneneintopf",
+  "rubriken": [
+   {
+    "name": "Gemüse & Obst",
+    "artikel": [
+     "Paprika rot – 1 Stück (200 g)",
+     "Paprika gelb – 1 Stück (200 g)",
+     "Rote Zwiebel – 1 Stück (120 g)",
+     "Zwiebel – 1 kleine (80 g)",
+     "Wirsing – 1 kleiner Kopf (300 g)",
+     "Karotten – 2 Stück (150 g)",
+     "Staudensellerie – 2 Stangen (100 g)",
+     "Kartoffeln festkochend – 200 g",
+     "Romanasalat – 1 Kopf",
+     "Limette – 1 Stück",
+     "Knoblauch – 1 Knolle"
+    ]
+   },
+   {
+    "name": "Fleisch & Kühlregal",
+    "artikel": [
+     "Hähnchenbrustfilet – 250 g",
+     "Skyr natur – 350 g",
+     "Parmesan – 30 g"
+    ]
+   },
+   {
+    "name": "Vorrat & Konserven",
+    "artikel": [
+     "Weiße Bohnen – 2 Dosen à 400 g",
+     "Kidneybohnen – 1 Dose",
+     "Gehackte Tomaten – 1 Dose à 400 g",
+     "Vollkorn-Wraps – 2 Stück"
+    ]
+   }
+  ],
+  "pruefen": [
+   "Rapsöl",
+   "Olivenöl",
+   "Tomatenmark",
+   "Gemüsebrühe",
+   "Paprikapulver edelsüß",
+   "Paprikapulver geräuchert",
+   "Kreuzkümmel",
+   "Knoblauchpulver",
+   "Oregano",
+   "Rosmarin",
+   "Thymian",
+   "Lorbeerblätter",
+   "Chiliflocken"
+  ]
  }
 ]
