@@ -1963,5 +1963,208 @@
    "Dritte Portion als Meal Prep: Blech-Inhalt und Skyr getrennt bis zu 2 Tage im Kühlschrank; in der Pfanne 4–5 min aufbraten, dann werden Gnocchi und Tofu wieder knusprig.",
    "Beide Bleche nutzen: Auf einem einzigen Blech liegt alles zu eng, das Gemüse dämpft dann statt zu rösten."
   ]
+ },
+ {
+  "id": "kw51-burger-bowl",
+  "arbeitszeit": 25,
+  "batch": "2026-KW51-2",
+  "eier": "keine",
+  "gesamtzeit": 35,
+  "hinweise": [
+   "Salz, Pfeffer, Gewürze und Süßstoff in Yazio weglassen (≈ 0 kcal); Gurkenwasser ebenso.",
+   "Rinderhack mit 5 % Fett nehmen – normales Rinderhack (15–20 % Fett) bringt ca. +120 kcal pro Portion.",
+   "Gewürzgurken: Süß-saure Sorten haben Zucker; in Yazio das Glasprodukt eintragen.",
+   "Meal Prep geht gut: Kartoffeln und Hack getrennt vom Salat und von der Soße aufbewahren, nur Kartoffeln und Hack aufwärmen."
+  ],
+  "naehrwerte_portion": {
+   "bst": 9,
+   "eiweiss": 55,
+   "fett": 16,
+   "kcal": 590,
+   "kh": 52
+  },
+  "portionen": 2,
+  "reihenfolge": 2,
+  "schritte": [
+   "Ofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vorheizen. Kartoffeln mit Schale in 1,5 cm Würfel schneiden, auf einem Blech mit 8 g Rapsöl, 1/2 TL Salz, 1 TL Paprikapulver edelsüß und Pfeffer mischen. 25–30 min backen, nach 15 min wenden.",
+   "Burger-Soße: 20 g Gewürzgurken sehr fein hacken. Skyr mit Senf, Tomatenmark, den gehackten Gurken, 1–2 EL Gurkenwasser, flüssigem Süßstoff (entspricht ca. 1 TL Zucker), 1/2 TL Paprikapulver edelsüß, je 1/4 TL Knoblauch- und Zwiebelpulver, einer Prise Salz und Pfeffer glattrühren. Kalt stellen.",
+   "Romanasalat in feine Streifen schneiden, Tomaten und Gurke würfeln, rote Zwiebel sehr fein würfeln, restliche Gewürzgurken in Scheiben schneiden.",
+   "10 min vor Ende der Kartoffeln: Eine beschichtete Pfanne stark erhitzen, 2 g Rapsöl hineingeben. Hack darin 6–8 min krümelig und kräftig braun anbraten (nicht zu oft rühren). Mit 1/2 TL Salz, Pfeffer, 1/2 TL geräuchertem Paprikapulver und 1/2 TL Knoblauchpulver würzen.",
+   "Herd ausschalten, Gouda über das Hack streuen, Deckel auflegen und 1–2 min schmelzen lassen.",
+   "Anrichten: Salat in zwei Schüsseln, darauf Kartoffeln, Käse-Hack, Tomaten, Gurke, Zwiebel und Gewürzgurken verteilen, mit der Burger-Soße beträufeln."
+  ],
+  "tags": [
+   "Rind",
+   "Bowl",
+   "Ofen",
+   "Burger",
+   "Skyr-Soße"
+  ],
+  "titel": "Burger-Bowl mit Ofenkartoffeln, Rinderhack & Burger-Skyr-Soße",
+  "zutaten": [
+   {
+    "einheit": "g",
+    "menge": 300,
+    "name": "Rinderhackfleisch, mager (5 % Fett), roh"
+   },
+   {
+    "einheit": "g",
+    "menge": 500,
+    "name": "Kartoffeln, festkochend, roh"
+   },
+   {
+    "einheit": "g",
+    "menge": 10,
+    "name": "Rapsöl"
+   },
+   {
+    "einheit": "g",
+    "menge": 200,
+    "name": "Romanasalat"
+   },
+   {
+    "einheit": "g",
+    "menge": 200,
+    "name": "Tomaten"
+   },
+   {
+    "einheit": "g",
+    "menge": 150,
+    "name": "Salatgurke"
+   },
+   {
+    "einheit": "g",
+    "menge": 60,
+    "name": "Zwiebel rot"
+   },
+   {
+    "einheit": "g",
+    "menge": 80,
+    "name": "Gewürzgurken"
+   },
+   {
+    "einheit": "g",
+    "menge": 40,
+    "name": "Gouda light (30 % Fett i. Tr.), gerieben"
+   },
+   {
+    "einheit": "g",
+    "menge": 150,
+    "name": "Skyr natur"
+   },
+   {
+    "einheit": "g",
+    "menge": 10,
+    "name": "Senf mittelscharf"
+   },
+   {
+    "einheit": "g",
+    "menge": 15,
+    "name": "Tomatenmark"
+   }
+  ]
+ },
+ {
+  "id": "kw51-thunfisch-pasta",
+  "arbeitszeit": 20,
+  "batch": "2026-KW51-2",
+  "eier": "keine",
+  "gesamtzeit": 25,
+  "hinweise": [
+   "Salz, Pfeffer, Gewürze und Nudelwasser in Yazio weglassen (≈ 0 kcal).",
+   "Thunfisch im eigenen Saft nehmen, nicht in Öl – sonst ca. +150 kcal pro Portion. Abtropfgewicht steht auf der Dose (meist 130–150 g).",
+   "Schmeckt aufgewärmt am nächsten Tag gut; dann einen Schuss Wasser zugeben."
+  ],
+  "naehrwerte_portion": {
+   "bst": 12,
+   "eiweiss": 57,
+   "fett": 12,
+   "kcal": 600,
+   "kh": 62
+  },
+  "portionen": 2,
+  "reihenfolge": 3,
+  "schritte": [
+   "Nudelwasser aufsetzen und salzen. Zwiebel und 2 Knoblauchzehen fein würfeln, Zucchini in 1 cm Würfel schneiden. Thunfisch abtropfen lassen, Kapern grob hacken, Petersilie hacken. Etwas Zitronenschale abreiben, 10 g Saft auspressen.",
+   "Olivenöl in einer großen Pfanne erhitzen. Zwiebel 3 min glasig braten, Zucchini zugeben und 4 min mitbraten, leicht salzen. Knoblauch, Tomatenmark, 1 TL Oregano und nach Geschmack 1/4 TL Chiliflocken 1 min mitrösten.",
+   "Gehackte Tomaten zugeben, mit Pfeffer würzen und 8–10 min offen köcheln lassen. Parallel die Spaghetti nach Packungsangabe al dente kochen, vor dem Abgießen 100 ml Nudelwasser abnehmen.",
+   "Thunfisch in Stücken, Kapern und Spinat in die Soße geben und 2 min erhitzen, bis der Spinat zusammenfällt. Spaghetti mit etwas Nudelwasser untermischen, bis die Soße sie umhüllt.",
+   "Mit Zitronensaft, Zitronenabrieb und Pfeffer abschmecken; erst jetzt bei Bedarf salzen (Kapern und Thunfisch sind salzig). Mit Petersilie und frisch geriebenem Parmesan servieren."
+  ],
+  "tags": [
+   "Fisch",
+   "Pasta",
+   "Schnell",
+   "Italienisch",
+   "Vorrat"
+  ],
+  "titel": "Thunfisch-Tomaten-Pasta mit Zucchini, Kapern & Spinat",
+  "zutaten": [
+   {
+    "einheit": "g",
+    "menge": 140,
+    "name": "Vollkornspaghetti, trocken"
+   },
+   {
+    "einheit": "g",
+    "menge": 280,
+    "name": "Thunfisch im eigenen Saft, abgetropft"
+   },
+   {
+    "einheit": "g",
+    "menge": 400,
+    "name": "Gehackte Tomaten (Dose)"
+   },
+   {
+    "einheit": "g",
+    "menge": 300,
+    "name": "Zucchini"
+   },
+   {
+    "einheit": "g",
+    "menge": 100,
+    "name": "Babyspinat"
+   },
+   {
+    "einheit": "g",
+    "menge": 80,
+    "name": "Zwiebel"
+   },
+   {
+    "einheit": "g",
+    "menge": 6,
+    "name": "Knoblauch"
+   },
+   {
+    "einheit": "g",
+    "menge": 20,
+    "name": "Kapern, abgetropft"
+   },
+   {
+    "einheit": "g",
+    "menge": 20,
+    "name": "Tomatenmark"
+   },
+   {
+    "einheit": "g",
+    "menge": 10,
+    "name": "Olivenöl"
+   },
+   {
+    "einheit": "g",
+    "menge": 20,
+    "name": "Parmesan"
+   },
+   {
+    "einheit": "g",
+    "menge": 10,
+    "name": "Zitronensaft"
+   },
+   {
+    "einheit": "g",
+    "menge": 10,
+    "name": "Petersilie, frisch"
+   }
+  ]
  }
 ]

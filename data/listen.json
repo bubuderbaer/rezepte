@@ -303,37 +303,65 @@
  },
  {
   "id": "2026-KW51-2",
-  "batch": "2026-KW51-2",
-  "titel": "KW 51 – Gnocchi-Blech mit Räuchertofu",
-  "rubriken": [
-   {
-    "name": "Gemüse & Obst",
-    "artikel": [
-     "Zucchini – 2 Stück (400 g)",
-     "Paprika rot – 2 Stück (300 g)",
-     "Zwiebeln rot – 2 Stück (150 g)",
-     "Cherrytomaten – 250 g",
-     "Basilikum – 1 Topf",
-     "Knoblauch – 1 Knolle",
-     "Zitrone – 1 Stück"
-    ]
-   },
-   {
-    "name": "Kühlregal & Vorrat",
-    "artikel": [
-     "Gnocchi – 1 Packung (300 g benötigt)",
-     "Feta light – 150 g",
-     "Skyr natur – 300 g",
-     "Kichererbsen – 1 Dose (240 g abgetropft)"
-    ]
-   }
-  ],
   "pruefen": [
    "Räuchertofu (200 g)",
    "Olivenöl",
+   "Rapsöl",
+   "Tomatenmark",
+   "Senf mittelscharf",
+   "Süßstoff flüssig",
    "Oregano getrocknet",
    "Italienische Kräuter getrocknet",
-   "Paprikapulver edelsüß"
-  ]
+   "Paprikapulver edelsüß",
+   "Paprikapulver geräuchert",
+   "Knoblauchpulver",
+   "Zwiebelpulver",
+   "Chiliflocken"
+  ],
+  "rubriken": [
+   {
+    "artikel": [
+     "Zucchini – 4 Stück (700 g)",
+     "Paprika rot – 2 Stück (300 g)",
+     "Zwiebeln rot – 3 Stück (210 g)",
+     "Zwiebel – 1 Stück (80 g)",
+     "Cherrytomaten – 250 g",
+     "Tomaten – 2 Stück (200 g)",
+     "Salatgurke – 1 Stück",
+     "Romanasalatherzen – 1 Packung (200 g)",
+     "Kartoffeln festkochend – 500 g",
+     "Babyspinat – 100 g",
+     "Basilikum – 1 Topf",
+     "Petersilie glatt – 1 Bund",
+     "Knoblauch – 1 Knolle",
+     "Zitrone (Bio) – 1 Stück"
+    ],
+    "name": "Gemüse & Obst"
+   },
+   {
+    "artikel": [
+     "Rinderhack mager (5 % Fett) – 300 g",
+     "Gnocchi – 1 Packung (300 g benötigt)",
+     "Feta light – 150 g",
+     "Skyr natur – 450 g",
+     "Gouda light gerieben – 1 Packung (40 g benötigt)",
+     "Parmesan – 20 g"
+    ],
+    "name": "Fleisch & Kühlregal"
+   },
+   {
+    "artikel": [
+     "Kichererbsen – 1 Dose (240 g abgetropft)",
+     "Vollkornspaghetti – 140 g",
+     "Thunfisch im eigenen Saft – 2 Dosen (je ca. 140 g abgetropft)",
+     "Gehackte Tomaten – 1 Dose (400 g)",
+     "Kapern – 1 kleines Glas",
+     "Gewürzgurken – 1 Glas (80 g benötigt)"
+    ],
+    "name": "Vorrat & Konserven"
+   }
+  ],
+  "titel": "KW 51 – Gnocchi-Tofu-Blech, Burger-Bowl & Thunfisch-Pasta",
+  "batch": "2026-KW51-2"
  }
 ]
