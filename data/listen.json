@@ -261,5 +261,44 @@
    "Lorbeerblätter",
    "Chiliflocken"
   ]
+ },
+ {
+  "id": "2026-KW51",
+  "batch": "2026-KW51",
+  "titel": "KW 51 – Teriyaki-Lachs vom Blech",
+  "rubriken": [
+   {
+    "name": "Gemüse & Obst",
+    "artikel": [
+     "Süßkartoffel – 1 große (500 g)",
+     "Brokkoli – 1 großer Kopf (500 g)",
+     "Paprika rot – 2 Stück (300 g)",
+     "Frühlingszwiebeln – 1 Bund",
+     "Ingwer – 1 kleines Stück",
+     "Knoblauch – 1 Knolle",
+     "Limette – 1 Stück"
+    ]
+   },
+   {
+    "name": "Fisch & Kühlregal",
+    "artikel": [
+     "Lachsfilet ohne Haut – 375 g",
+     "Skyr natur – 300 g"
+    ]
+   },
+   {
+    "name": "Vorrat & Asia",
+    "artikel": [
+     "Sojasauce – 1 Flasche",
+     "Reisessig – 1 Flasche",
+     "Sesam – 1 Packung"
+    ]
+   }
+  ],
+  "pruefen": [
+   "Rapsöl",
+   "Speisestärke",
+   "Süßstoff flüssig"
+  ]
  }
 ]

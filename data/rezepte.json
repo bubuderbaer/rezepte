@@ -1747,5 +1747,115 @@
     "name": "Skyr natur"
    }
   ]
+ },
+ {
+  "id": "kw51-teriyaki-lachs-blech",
+  "batch": "2026-KW51",
+  "reihenfolge": 1,
+  "titel": "Teriyaki-Lachs vom Blech mit Süßkartoffel, Brokkoli & Limetten-Skyr",
+  "portionen": 3,
+  "arbeitszeit": 20,
+  "gesamtzeit": 40,
+  "eier": "keine",
+  "tags": [
+   "Lachs",
+   "Ofen",
+   "Blech",
+   "Asiatisch",
+   "Meal Prep"
+  ],
+  "naehrwerte_portion": {
+   "kcal": 635,
+   "eiweiss": 47,
+   "kh": 53,
+   "fett": 25,
+   "bst": 13
+  },
+  "zutaten": [
+   {
+    "name": "Lachsfilet ohne Haut, roh",
+    "menge": 375,
+    "einheit": "g"
+   },
+   {
+    "name": "Süßkartoffel, roh",
+    "menge": 500,
+    "einheit": "g"
+   },
+   {
+    "name": "Brokkoli",
+    "menge": 500,
+    "einheit": "g"
+   },
+   {
+    "name": "Paprika rot",
+    "menge": 300,
+    "einheit": "g"
+   },
+   {
+    "name": "Frühlingszwiebeln",
+    "menge": 60,
+    "einheit": "g"
+   },
+   {
+    "name": "Rapsöl",
+    "menge": 15,
+    "einheit": "g"
+   },
+   {
+    "name": "Sojasauce",
+    "menge": 45,
+    "einheit": "g"
+   },
+   {
+    "name": "Reisessig",
+    "menge": 15,
+    "einheit": "g"
+   },
+   {
+    "name": "Ingwer",
+    "menge": 10,
+    "einheit": "g"
+   },
+   {
+    "name": "Knoblauch",
+    "menge": 6,
+    "einheit": "g"
+   },
+   {
+    "name": "Speisestärke",
+    "menge": 6,
+    "einheit": "g"
+   },
+   {
+    "name": "Sesam",
+    "menge": 9,
+    "einheit": "g"
+   },
+   {
+    "name": "Skyr natur",
+    "menge": 300,
+    "einheit": "g"
+   },
+   {
+    "name": "Limettensaft",
+    "menge": 15,
+    "einheit": "g"
+   }
+  ],
+  "schritte": [
+   "Ofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vorheizen. Süßkartoffel schälen, in 2 cm große Würfel schneiden, auf dem Blech mit 2/3 des Rapsöls, Salz und Pfeffer mischen, 15 min backen.",
+   "Inzwischen Brokkoli in Röschen teilen (Strunk schälen und in Scheiben schneiden), Paprika in Streifen schneiden, mit dem restlichen Öl und etwas Salz mischen.",
+   "Teriyaki-Soße: Ingwer und Knoblauch fein reiben. Mit Sojasauce, Reisessig, 60 ml Wasser und flüssigem Süßstoff (entspricht ca. 2 EL Zucker) in einem kleinen Topf aufkochen. Speisestärke mit 1 EL kaltem Wasser glattrühren, einrühren und 1 min köcheln, bis die Soße andickt.",
+   "Brokkoli und Paprika nach 15 min aufs Blech geben, alles durchmischen und Platz für den Lachs schaffen. Lachs in 3 Stücke teilen, aufs Blech legen, mit der Hälfte der Teriyaki-Soße bestreichen. 12–14 min backen, bis der Lachs innen gerade glasig-saftig ist.",
+   "Sesam in einer trockenen Pfanne 2–3 min goldbraun rösten. Frühlingszwiebeln in Ringe schneiden. Skyr mit Limettensaft, etwas Limettenabrieb, Salz und dem Grün der Frühlingszwiebeln glattrühren.",
+   "Lachs mit der restlichen Teriyaki-Soße beträufeln, mit Sesam und Frühlingszwiebeln bestreuen, mit je 100 g Limetten-Skyr servieren."
+  ],
+  "hinweise": [
+   "Süßstoff, Salz und Pfeffer in Yazio weglassen (≈ 0 kcal).",
+   "Dritte Portion als Meal Prep: Lachs und Gemüse getrennt vom Skyr bis zu 2 Tage im Kühlschrank; kalt als Bowl essen oder bei 150 °C 8–10 min sanft erwärmen (Mikrowelle macht den Lachs trocken).",
+   "Wer mehr Sättigung braucht: 40 g Basmatireis (trocken) pro Person separat tracken, ca. +140 kcal.",
+   "Sojasauce natriumreich – nicht zusätzlich salzen, bevor abgeschmeckt ist."
+  ]
  }
 ]

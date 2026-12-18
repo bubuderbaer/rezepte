@@ -20,12 +20,14 @@
   "kw49-kabeljau-blech",
   "kw49-gemuese-lasagne",
   "kw50-haehnchen-fajita-blech",
-  "kw50-bohnen-wirsing-eintopf"
+  "kw50-bohnen-wirsing-eintopf",
+  "kw51-teriyaki-lachs-blech"
  ],
  "listen": [
   "2026-KW46",
   "2026-KW47-Weihnachten",
   "2026-KW49",
-  "2026-KW50"
+  "2026-KW50",
+  "2026-KW51"
  ]
 }
