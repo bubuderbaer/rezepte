@@ -1859,37 +1859,47 @@
   ]
  },
  {
-  "id": "kw51-gnocchi-haehnchen-blech",
+  "id": "kw51-gnocchi-tofu-blech",
   "batch": "2026-KW51-2",
   "reihenfolge": 1,
-  "titel": "Gnocchi-Hähnchen-Blech mit Zucchini, Paprika, Tomaten & Basilikum-Skyr",
+  "titel": "Gnocchi-Blech mit Räuchertofu, Kichererbsen, Feta & Basilikum-Skyr",
   "portionen": 3,
   "arbeitszeit": 20,
   "gesamtzeit": 45,
   "eier": "keine",
   "tags": [
-   "Hähnchen",
+   "Vegetarisch",
    "Ofen",
    "Blech",
    "Italienisch",
    "Meal Prep"
   ],
   "naehrwerte_portion": {
-   "kcal": 645,
-   "eiweiss": 64,
-   "kh": 65,
-   "fett": 13,
-   "bst": 8
+   "kcal": 640,
+   "eiweiss": 46,
+   "kh": 68,
+   "fett": 19,
+   "bst": 12
   },
   "zutaten": [
    {
-    "name": "Hähnchenbrustfilet, roh",
-    "menge": 450,
+    "name": "Gnocchi (Kühlregal)",
+    "menge": 300,
     "einheit": "g"
    },
    {
-    "name": "Gnocchi (Kühlregal)",
-    "menge": 400,
+    "name": "Räuchertofu",
+    "menge": 200,
+    "einheit": "g"
+   },
+   {
+    "name": "Kichererbsen, abgetropft",
+    "menge": 240,
+    "einheit": "g"
+   },
+   {
+    "name": "Feta light",
+    "menge": 150,
     "einheit": "g"
    },
    {
@@ -1914,12 +1924,7 @@
    },
    {
     "name": "Olivenöl",
-    "menge": 15,
-    "einheit": "g"
-   },
-   {
-    "name": "Mozzarella light, abgetropft",
-    "menge": 125,
+    "menge": 10,
     "einheit": "g"
    },
    {
@@ -1944,17 +1949,18 @@
    }
   ],
   "schritte": [
-   "Ofen auf 200 °C Umluft vorheizen (Fettpfanne + 1 Blech, beide mit Backpapier). Zucchini in Halbmonde, Paprika in 2–3 cm Stücke, rote Zwiebeln in Spalten schneiden. 2 Knoblauchzehen fein hacken.",
-   "Gnocchi (direkt aus der Packung), Zucchini, Paprika und Zwiebeln mit 10 g Olivenöl, dem gehackten Knoblauch, 1 TL Oregano, 1 TL italienischen Kräutern, 1/2 TL Salz und Pfeffer mischen. Auf beide Bleche verteilen (nicht stapeln, sonst wird nichts knusprig) und 15 min backen.",
-   "Inzwischen Hähnchen in 3 cm Würfel schneiden, mit 5 g Olivenöl, 1 TL Paprikapulver edelsüß, 1/2 TL Oregano, 1/2 TL Salz und Pfeffer mischen.",
-   "Bleche herausnehmen, alles wenden. Hähnchenwürfel und Cherrytomaten dazwischen verteilen, weitere 12 min backen.",
-   "Basilikum-Skyr: Zitrone abreiben und auspressen. Basilikum fein hacken (ein paar Blätter zum Garnieren aufheben), 1 Knoblauchzehe fein reiben. Mit Skyr, 15 g Zitronensaft, etwas Abrieb, Salz und Pfeffer glattrühren.",
-   "Mozzarella abtropfen lassen, in Stücke zupfen, über Hähnchen und Gnocchi verteilen und 4–5 min backen, bis er geschmolzen ist und das Hähnchen durch ist (innen nicht mehr rosa). Nach Bedarf nachsalzen und pfeffern, mit Basilikum bestreuen und mit je 100 g Basilikum-Skyr servieren."
+   "Ofen auf 200 °C Umluft vorheizen (Fettpfanne + 1 Blech, beide mit Backpapier). Zucchini in Halbmonde, Paprika in 2–3 cm Stücke, rote Zwiebeln in Spalten schneiden. 2 Knoblauchzehen fein hacken. Kichererbsen abgießen, abspülen und mit Küchenpapier gut trocken tupfen. Räuchertofu in 1,5 cm Würfel schneiden und ebenfalls trocken tupfen.",
+   "Gnocchi (direkt aus der Packung), Gemüse, Kichererbsen und Tofu mit dem Olivenöl, dem gehackten Knoblauch, 1 TL Oregano, 1 TL italienischen Kräutern, 1 TL Paprikapulver edelsüß, nur 1/4 TL Salz (Feta und Räuchertofu sind salzig) und Pfeffer mischen. Auf beide Bleche verteilen (nicht stapeln) und 15 min backen.",
+   "Bleche herausnehmen, alles wenden. Cherrytomaten dazwischen verteilen, Feta darüberbröseln und weitere 12–15 min backen, bis Gnocchi und Tofu goldbraun und knusprig sind.",
+   "Inzwischen Basilikum-Skyr: Zitrone abreiben und auspressen. Basilikum fein hacken (ein paar Blätter zum Garnieren aufheben), 1 Knoblauchzehe fein reiben. Mit Skyr, 15 g Zitronensaft, etwas Abrieb, einer Prise Salz und Pfeffer glattrühren.",
+   "Blech abschmecken (Pfeffer, Salz nur bei Bedarf), mit Basilikum bestreuen und mit je 100 g Basilikum-Skyr servieren."
   ],
   "hinweise": [
    "Salz, Pfeffer, Gewürze und getrocknete Kräuter in Yazio weglassen (≈ 0 kcal).",
-   "Gnocchi in Yazio mit dem Packungsprodukt eintragen – Kühlregal-Gnocchi schwanken zwischen ca. 140 und 170 kcal/100 g.",
-   "Dritte Portion als Meal Prep: Blech-Inhalt und Skyr getrennt bis zu 2 Tage im Kühlschrank; in der Pfanne 4–5 min aufbraten, dann werden die Gnocchi wieder knusprig.",
+   "Gnocchi und Räuchertofu in Yazio mit dem Packungsprodukt eintragen – beide schwanken je nach Marke deutlich (Gnocchi ca. 140–170 kcal, Räuchertofu ca. 150–200 kcal/100 g).",
+   "Nur 300 g Gnocchi, damit mehr Platz für Eiweiß bleibt; Rest der Packung separat verwenden.",
+   "Statt Räuchertofu geht auch Natur-Tofu: dann vor dem Backen mit 1 EL Sojasauce und 1 TL geräuchertem Paprikapulver mischen, sonst schmeckt er fade.",
+   "Dritte Portion als Meal Prep: Blech-Inhalt und Skyr getrennt bis zu 2 Tage im Kühlschrank; in der Pfanne 4–5 min aufbraten, dann werden Gnocchi und Tofu wieder knusprig.",
    "Beide Bleche nutzen: Auf einem einzigen Blech liegt alles zu eng, das Gemüse dämpft dann statt zu rösten."
   ]
  }

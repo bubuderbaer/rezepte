@@ -304,7 +304,7 @@
  {
   "id": "2026-KW51-2",
   "batch": "2026-KW51-2",
-  "titel": "KW 51 – Gnocchi-Hähnchen-Blech",
+  "titel": "KW 51 – Gnocchi-Blech mit Räuchertofu",
   "rubriken": [
    {
     "name": "Gemüse & Obst",
@@ -319,16 +319,17 @@
     ]
    },
    {
-    "name": "Fleisch & Kühlregal",
+    "name": "Kühlregal & Vorrat",
     "artikel": [
-     "Hähnchenbrustfilet – 450 g",
-     "Gnocchi – 400 g",
-     "Mozzarella light – 1 Kugel (125 g)",
-     "Skyr natur – 300 g"
+     "Gnocchi – 1 Packung (300 g benötigt)",
+     "Feta light – 150 g",
+     "Skyr natur – 300 g",
+     "Kichererbsen – 1 Dose (240 g abgetropft)"
     ]
    }
   ],
   "pruefen": [
+   "Räuchertofu (200 g)",
    "Olivenöl",
    "Oregano getrocknet",
    "Italienische Kräuter getrocknet",
