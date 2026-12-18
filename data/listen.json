@@ -300,5 +300,39 @@
    "Speisestärke",
    "Süßstoff flüssig"
   ]
+ },
+ {
+  "id": "2026-KW51-2",
+  "batch": "2026-KW51-2",
+  "titel": "KW 51 – Gnocchi-Hähnchen-Blech",
+  "rubriken": [
+   {
+    "name": "Gemüse & Obst",
+    "artikel": [
+     "Zucchini – 2 Stück (400 g)",
+     "Paprika rot – 2 Stück (300 g)",
+     "Zwiebeln rot – 2 Stück (150 g)",
+     "Cherrytomaten – 250 g",
+     "Basilikum – 1 Topf",
+     "Knoblauch – 1 Knolle",
+     "Zitrone – 1 Stück"
+    ]
+   },
+   {
+    "name": "Fleisch & Kühlregal",
+    "artikel": [
+     "Hähnchenbrustfilet – 450 g",
+     "Gnocchi – 400 g",
+     "Mozzarella light – 1 Kugel (125 g)",
+     "Skyr natur – 300 g"
+    ]
+   }
+  ],
+  "pruefen": [
+   "Olivenöl",
+   "Oregano getrocknet",
+   "Italienische Kräuter getrocknet",
+   "Paprikapulver edelsüß"
+  ]
  }
 ]
